@@ -1,0 +1,62 @@
+{
+  "flower_gazania0": [
+    "flower_gazania_b_LOD1",
+    192,
+    112
+  ],
+  "flower_gazania1": [
+    "flower_gazania_d_LOD1",
+    563,
+    408
+  ],
+  "flower_gazania2": [
+    "flower_gazania_c_LOD2",
+    209,
+    142
+  ],
+  "flower_empodium0": [
+    "flower_empodium_d_LOD2",
+    138,
+    59
+  ],
+  "flower_empodium1": [
+    "flower_empodium_e_LOD1",
+    134,
+    61
+  ],
+  "shrub_020": [
+    "shrub_02_a_LOD2",
+    1935,
+    1495
+  ],
+  "shrub_021": [
+    "shrub_02_b_LOD2",
+    1364,
+    1030
+  ],
+  "shrub_022": [
+    "shrub_02_d_LOD2",
+    1336,
+    1060
+  ],
+  "jacaranda_tree0": [
+    "jacaranda_tree_trunk_LOD1",
+    14439,
+    14392
+  ],
+  "jacaranda_tree1": [
+    "jacaranda_tree_leaves_d_LOD1",
+    22,
+    16
+  ],
+  "jacaranda_tree2": [
+    "jacaranda_tree_leaves_e_LOD1",
+    26,
+    21
+  ],
+  "twigs": [
+    "jacaranda_tree_LOD1",
+    49513,
+    40377
+  ]
+}

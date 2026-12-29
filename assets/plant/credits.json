@@ -1,0 +1,287 @@
+{
+  "modular_street_seating": {
+    "title": "Modular Street Seating",
+    "authors": {
+      "Stuart Attenborrow": "All"
+    },
+    "license": "CC0 1.0",
+    "page": "https://polyhaven.com/a/modular_street_seating",
+    "mesh_source": {
+      "file": "modular_street_seating_1k.blend",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/blend/1k/modular_street_seating/modular_street_seating_1k.blend",
+      "md5": "c9feabfcb32a8280e855bb03e8fdb869",
+      "sha256": "5ad6987d66cbcf640559f414c3918d3243e6effd52faef8592b5498c6f7e2052",
+      "bytes": 683620
+    },
+    "textures": []
+  },
+  "jacaranda_tree": {
+    "title": "Jacaranda Tree",
+    "authors": {
+      "Rob Tuytel": "guidance",
+      "Rico Cilliers": "All"
+    },
+    "license": "CC0 1.0",
+    "page": "https://polyhaven.com/a/jacaranda_tree",
+    "mesh_source": {
+      "file": "jacaranda_tree_1k.blend",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/blend/1k/jacaranda_tree/jacaranda_tree_1k.blend",
+      "md5": "1b827c7c364c6ebb2cbbff0f02b52a15",
+      "sha256": "e28e9ea0deb782a830420126b3c5536bde44d1b532cbfb4dccbcc0e46119a0ce",
+      "bytes": 180228496
+    },
+    "textures": [
+      {
+        "file": "jacaranda_tree_branches_diff_1k.png",
+        "url": "https://dl.polyhaven.org/file/ph-assets/Models/png/1k/jacaranda_tree/jacaranda_tree_branches_diff_1k.png",
+        "md5": "ad4488598993a114236807d60136fc7b",
+        "sha256": "fe671f7fae88e269e4a517b6ff7be74ae3c2d1fdedfea206ebfa9941af0d9e20",
+        "bytes": 5223386
+      },
+      {
+        "file": "jacaranda_tree_leaves_alpha_1k.png",
+        "url": "https://dl.polyhaven.org/file/ph-assets/Models/png/1k/jacaranda_tree/jacaranda_tree_leaves_alpha_1k.png",
+        "md5": "740214de7b900e30737009ff4ee2c01a",
+        "sha256": "c708a7e928a2e4d26981b021a22deeefc0ebb0e467f60b53cfa636a7e24d68f7",
+        "bytes": 506043
+      },
+      {
+        "file": "jacaranda_tree_leaves_diff_1k.png",
+        "url": "https://dl.polyhaven.org/file/ph-assets/Models/png/1k/jacaranda_tree/jacaranda_tree_leaves_diff_1k.png",
+        "md5": "879ef43acb3443e247a2d32713fec86c",
+        "sha256": "5729978e92649ee6cc70bdc457aac1b28b16a10bde0a55004b659a1923c8861b",
+        "bytes": 2364526
+      },
+      {
+        "file": "jacaranda_tree_trunk_diff_1k.png",
+        "url": "https://dl.polyhaven.org/file/ph-assets/Models/png/1k/jacaranda_tree/jacaranda_tree_trunk_diff_1k.png",
+        "md5": "eb97b09e36a6683ab5c15496d08a65b2",
+        "sha256": "9ba4a3af9d38d54638df35a2bae4f30455f5fb25c080825f6e22af4e5d65c7f2",
+        "bytes": 5450061
+      }
+    ]
+  },
+  "shrub_02": {
+    "title": "Shrub 02",
+    "authors": {
+      "Rico Cilliers": "All"
+    },
+    "license": "CC0 1.0",
+    "page": "https://polyhaven.com/a/shrub_02",
+    "mesh_source": {
+      "file": "shrub_02_1k.blend",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/blend/1k/shrub_02/shrub_02_1k.blend",
+      "md5": "7861bc836d90eda975bdcd14788684a3",
+      "sha256": "56d0a66207ade193224ec2f1ca1996d35b415ec0fc3ec8fdd17574629d0ace7b",
+      "bytes": 1094180
+    },
+    "textures": [
+      {
+        "file": "shrub_02_alpha_1k.png",
+        "url": "https://dl.polyhaven.org/file/ph-assets/Models/png/1k/shrub_02/shrub_02_alpha_1k.png",
+        "md5": "64a1f609d80ea076b43412498a3d2db5",
+        "sha256": "5c2c31bac311051db77443e1780078403c2df0a832c40fe6ed7bcd982695cdf0",
+        "bytes": 91741
+      },
+      {
+        "file": "shrub_02_diff_1k.jpg",
+        "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/shrub_02/shrub_02_diff_1k.jpg",
+        "md5": "3f4ae281928de030c7d4e41ad5b88a8b",
+        "sha256": "9956eff294034d70516d867e9668428a23d782feb3d4c34061dce5e44bacd5a8",
+        "bytes": 395120
+      }
+    ]
+  },
+  "flower_gazania": {
+    "title": "Flower Gazania",
+    "authors": {
+      "James Ray Cock": "modeling",
+      "Jenelle van Heerden": "Photography"
+    },
+    "license": "CC0 1.0",
+    "page": "https://polyhaven.com/a/flower_gazania",
+    "mesh_source": {
+      "file": "flower_gazania_1k.blend",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/blend/1k/flower_gazania/flower_gazania_1k.blend",
+      "md5": "b0585cdb57a9e6e0ff5c556938774dee",
+      "sha256": "6032e53b3defd50fb552c9b7c837fbb9ef0263bcc477cd0c0105cb73a36d1514",
+      "bytes": 838903
+    },
+    "textures": [
+      {
+        "file": "flower_gazania_alpha_1k.png",
+        "url": "https://dl.polyhaven.org/file/ph-assets/Models/png/1k/flower_gazania/flower_gazania_alpha_1k.png",
+        "md5": "72a02f7f5a2c73e5d61e8f0b22fb3473",
+        "sha256": "b6e4db1c4925217bfbb7da0c030f88acb15cc28fbfbf977a585f6b35fb2cf711",
+        "bytes": 110222
+      },
+      {
+        "file": "flower_gazania_diff_1k.jpg",
+        "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/flower_gazania/flower_gazania_diff_1k.jpg",
+        "md5": "617b04076469b00d231225d565f520f4",
+        "sha256": "9d3022ebe7bfe0493a3e46aad87ea4746ea51df8c8b3e19294f1bb718a3147bb",
+        "bytes": 435784
+      }
+    ]
+  },
+  "flower_empodium": {
+    "title": "Flower Empodium",
+    "authors": {
+      "Jenelle van Heerden": "Photography",
+      "Rico Cilliers": "modeling"
+    },
+    "license": "CC0 1.0",
+    "page": "https://polyhaven.com/a/flower_empodium",
+    "mesh_source": {
+      "file": "flower_empodium_1k.blend",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/blend/1k/flower_empodium/flower_empodium_1k.blend",
+      "md5": "5fd2493a8ebebbacb603afbb0c496c46",
+      "sha256": "9d4559df23311c4d7dcf8a0f0aefc8345d0e24954dc2d7af169fa22de428687e",
+      "bytes": 235940
+    },
+    "textures": [
+      {
+        "file": "flower_empodium_alpha_1k.png",
+        "url": "https://dl.polyhaven.org/file/ph-assets/Models/png/1k/flower_empodium/flower_empodium_alpha_1k.png",
+        "md5": "d7dc98ecc635eaca688f8d7214452ccd",
+        "sha256": "41aa40a0f570160ca64e8d99e49b4eecdc852158a6b021545831f0d654b0529e",
+        "bytes": 111029
+      },
+      {
+        "file": "flower_empodium_diff_1k.jpg",
+        "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/flower_empodium/flower_empodium_diff_1k.jpg",
+        "md5": "16ba75adf653c6cfcfa84794bed24a06",
+        "sha256": "eca8de7f24d5612d918ddd02339698f9c44b00ad5a9d2fb61d6acda267786129",
+        "bytes": 173921
+      }
+    ]
+  },
+  "fir_tree_01": {
+    "title": "Fir Tree 01",
+    "authors": {
+      "Rob Tuytel": "photography",
+      "Rico Cilliers": "modeling"
+    },
+    "license": "CC0 1.0",
+    "page": "https://polyhaven.com/a/fir_tree_01",
+    "mesh_source": null,
+    "textures": [
+      {
+        "file": "fir_tree_01_twig_alpha_1k.png",
+        "url": "https://dl.polyhaven.org/file/ph-assets/Models/png/1k/fir_tree_01/fir_tree_01_twig_alpha_1k.png",
+        "md5": "02ab808c8b2ff77ad9fdb2f92892db80",
+        "sha256": "3f399629337e7ac3af27a01b08ffb9c0d60224a9dd374a1427761a5c2eea9d6e",
+        "bytes": 371026
+      },
+      {
+        "file": "fir_tree_01_twig_diff_1k.png",
+        "url": "https://dl.polyhaven.org/file/ph-assets/Models/png/1k/fir_tree_01/fir_tree_01_twig_diff_1k.png",
+        "md5": "3791a2e595b63410ed0bd054633373de",
+        "sha256": "76f6d0c0044d76bac08fbbd3d2ac1c9b66bb046de7d0b1a22aa9b319308f3833",
+        "bytes": 3411459
+      }
+    ]
+  },
+  "fern_02": {
+    "title": "Fern 02",
+    "authors": {
+      "Rob Tuytel": "scanning",
+      "Rico Cilliers": "modeling"
+    },
+    "license": "CC0 1.0",
+    "page": "https://polyhaven.com/a/fern_02",
+    "mesh_source": {
+      "file": "fern_02_1k.blend",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/blend/1k/fern_02/fern_02_1k.blend",
+      "md5": "6ad31e08091b148241683d48486be258",
+      "sha256": "1bfb6e12d805cc97035c8cbd051187ca6db650e3157fd8884afcf66a6c4e78eb",
+      "bytes": 261459
+    },
+    "textures": [
+      {
+        "file": "fern_02_alpha_1k.png",
+        "url": "https://dl.polyhaven.org/file/ph-assets/Models/png/1k/fern_02/fern_02_alpha_1k.png",
+        "md5": "1421e5e36946c23a7ddcc907de89025c",
+        "sha256": "ea3c64284c7ebdeedf484d2d816eae92825ec526140c3bb83859ddc7a64001f9",
+        "bytes": 114589
+      },
+      {
+        "file": "fern_02_diff_1k.jpg",
+        "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/fern_02/fern_02_diff_1k.jpg",
+        "md5": "82c18a6cfd5ae91c37c0e078f591181c",
+        "sha256": "a828a6e7b4c01c826911e2eac4b3afc7457dab7b3b392a31c681ed88b7d50029",
+        "bytes": 315705
+      }
+    ]
+  },
+  "potted_plant_02": {
+    "title": "Potted Plant 02",
+    "authors": {
+      "Rico Cilliers": "All"
+    },
+    "license": "CC0 1.0",
+    "page": "https://polyhaven.com/a/potted_plant_02",
+    "mesh_source": {
+      "file": "potted_plant_02_1k.blend",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/blend/1k/potted_plant_02/potted_plant_02_1k.blend",
+      "md5": "163df1645574fbc0f35e72ee6d212552",
+      "sha256": "965c69cccdfe590965aef12d73608eb00da74006b319b167ec6e40f0fc2063f5",
+      "bytes": 8110012
+    },
+    "textures": [
+      {
+        "file": "potted_plant_02_leaves_alpha_1k.png",
+        "url": "https://dl.polyhaven.org/file/ph-assets/Models/png/1k/potted_plant_02/potted_plant_02_leaves_alpha_1k.png",
+        "md5": "257cbcf74e428dc583a1d66511f2b3c0",
+        "sha256": "af56887c4a14b1ace924906529ee56d46ad102e0738bcdf53569a57ce1a56bd1",
+        "bytes": 100823
+      },
+      {
+        "file": "potted_plant_02_leaves_diff_1k.png",
+        "url": "https://dl.polyhaven.org/file/ph-assets/Models/png/1k/potted_plant_02/potted_plant_02_leaves_diff_1k.png",
+        "md5": "e40343a5d93db54caba5469b59cff76a",
+        "sha256": "c664ad56c2117d82ea3b6907d0e6554f1d627da05e0f3e28f71e31bea98c667f",
+        "bytes": 4282900
+      },
+      {
+        "file": "potted_plant_02_pot_diff_1k.png",
+        "url": "https://dl.polyhaven.org/file/ph-assets/Models/png/1k/potted_plant_02/potted_plant_02_pot_diff_1k.png",
+        "md5": "550416d1c00b0ce2c8eba7de8aa5975d",
+        "sha256": "8988e4ce4d985162e5753b9864eb0971c72532d6f1e9914a513b04570a5b3449",
+        "bytes": 4980098
+      }
+    ]
+  },
+  "grass_medium_01": {
+    "title": "Grass Medium 01",
+    "authors": {
+      "Rob Tuytel": "Photography",
+      "Rico Cilliers": "Modeling"
+    },
+    "license": "CC0 1.0",
+    "page": "https://polyhaven.com/a/grass_medium_01",
+    "mesh_source": {
+      "file": "grass_medium_01_1k.blend",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/blend/1k/grass_medium_01/grass_medium_01_1k.blend",
+      "md5": "e37f4fa4c90ddeb807ce6b4c09e3033d",
+      "sha256": "5bbeaf7161508c1de66f137e7fcaec6fdea9c4ac0faa134c384c89c97271bec2",
+      "bytes": 1832028
+    },
+    "textures": [
+      {
+        "file": "grass_medium_01_alpha_1k.png",
+        "url": "https://dl.polyhaven.org/file/ph-assets/Models/png/1k/grass_medium_01/grass_medium_01_alpha_1k.png",
+        "md5": "6b5b251ef1ca9a69ab9f49def66d758a",
+        "sha256": "711a8e49af758d6a6ce1f610db858899a27be19da6d1866bd35c13bc7b8ffeff",
+        "bytes": 648718
+      },
+      {
+        "file": "grass_medium_01_diff_1k.jpg",
+        "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/grass_medium_01/grass_medium_01_diff_1k.jpg",
+        "md5": "6b18ed50d776fd20c1304d9994bd764e",
+        "sha256": "71495bd6a11fddcab0aaff38246fea1a7b802a705483f1c7cbca53955daa8050",
+        "bytes": 395673
+      }
+    ]
+  }
+}

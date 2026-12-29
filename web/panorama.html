@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="zh-CN"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=5,viewport-fit=cover">
+<meta name="copyright" content="@@LICENSE@@"><title>九龙湖校区 · 360° 全景</title>
+<style>
+:root{--dark:#0c3333;--light:#fffdf4;--rule:#ffffff40;--green:#12443d;--hi:#fae5af;--edge:clamp(18px,3.3vw,70px);color-scheme:dark}
+*{box-sizing:border-box}body{margin:0;overflow:hidden;position:fixed;inset:0;background:#133335;color:var(--light);font:14px/1.5 system-ui,"Microsoft YaHei",sans-serif;-webkit-tap-highlight-color:transparent;user-select:none}button{font:inherit;color:inherit;background:transparent;border:0;padding:0;cursor:pointer;display:flex;align-items:center;justify-content:center;fill:none;transition:background .18s}a{color:inherit;text-decoration:none}
+button:focus-visible,a:focus-visible{outline:2px solid var(--hi);outline-offset:2px}button:hover{background:#ffffff24}svg{width:21px;height:21px;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}button[aria-pressed=true]{background:#fff8dd;color:#173b35}
+#sphere,.scrim{position:absolute;inset:0;width:100%;height:100%;outline:0}
+#sphere{touch-action:none;cursor:grab;background:linear-gradient(#668fc1,#faf9dd);z-index:0}#sphere:active{cursor:grabbing}
+.scrim{pointer-events:none;background:linear-gradient(180deg,#11222794 0%,#15293900 20%,#17383700 52%,#1021201c 62%,#112726ac 83%,#091f20f5)}
+#bar{position:absolute;display:flex;justify-content:space-between;gap:15px;align-items:center;top:max(22px,env(safe-area-inset-top));left:var(--edge);right:var(--edge)}
+.logo{display:flex;gap:13px;align-items:center;text-shadow:0 2px 8px #15263770}.logo>svg{width:45px;height:45px;stroke-width:1.5;color:var(--hi)}.logo b{font-family:"STSong",SimSun,serif;font-weight:bold;letter-spacing:.1em;font-size:22px;line-height:1.25;display:block}.logo small{font-size:10px;font-weight:650;letter-spacing:.18em}
+.glass{background:#103837d9;backdrop-filter:blur(18px);border:1px solid var(--rule);border-radius:13px;box-shadow:0 4px 18px #04212a24}
+.tools{display:flex;align-items:center;gap:1px;padding:4px}.tools button{height:38px;min-width:40px;padding:0 10px;border-radius:9px;gap:7px;white-space:nowrap;font-size:13px}
+.tools i{height:21px;width:1px;background:var(--rule);margin:0 4px}
+#mapCard{position:absolute;top:88px;right:var(--edge);width:min(432px,84vw);overflow:hidden;padding:10px;z-index:3}
+#mapCard .head{display:flex;align-items:center;justify-content:space-between;padding:1px 3px 9px 5px;letter-spacing:.09em}#mapCard small{color:#c6d8cf;font-size:12px;letter-spacing:0}
+#atlas{position:relative;border-radius:7px;background:#cbd6cc;aspect-ratio:3/2}
+#atlas img{display:block;width:100%;height:100%;border-radius:7px;pointer-events:none}
+#atlas button{position:absolute;transform:translate(-50%,-50%);width:23px;height:23px;font-size:10.5px;border:1.4px solid #fffde7;border-radius:50%;font-weight:650;background:#184e47;box-shadow:0 1px 6px #18242678;transition:.15s}
+#atlas button[aria-current=true],#atlas button:hover{background:#cd652c;z-index:3;transform:translate(-50%,-50%) scale(1.12)}
+#atlas button::before{content:'';position:absolute;left:50%;bottom:50%;height:var(--line);width:1px;transform-origin:50% 100%;transform:rotate(var(--rot));background:white;z-index:-1}
+#status{position:absolute;top:46%;left:50%;transform:translate(-50%,-50%);background:#0b3938ed;padding:15px 23px;border-radius:12px;max-width:90%;text-align:center}
+#zoomBar{position:absolute;right:var(--edge);top:41%;display:grid;padding:4px;z-index:1}#zoomBar button{width:35px;height:38px;border-radius:8px;font-size:24px}
+#zoomBar span{font-weight:600;font-size:11px;line-height:28px;text-align:center;font-variant-numeric:tabular-nums}
+[hidden]{display:none!important}#restore{position:absolute;right:var(--edge);top:max(16px,env(safe-area-inset-top));padding:12px;opacity:.65}
+#bottom{position:absolute;left:var(--edge);right:var(--edge);bottom:max(32px,env(safe-area-inset-bottom));pointer-events:none}
+.location{display:flex;justify-content:space-between;align-items:flex-end;text-shadow:0 1px 10px #0a1b1df2;margin:0 0 23px}.location small{display:block;letter-spacing:.18em;font-size:12px;font-weight:600;color:var(--hi)}
+h1{font-size:clamp(31px,2.8vw,52px);line-height:1.3;font-family:STSong,'Songti SC',SimSun,serif;margin:6px 0;letter-spacing:.05em}
+p{margin:0;font-size:14px;letter-spacing:.03em}.info{display:flex;gap:18px;align-items:center;font-size:12px;letter-spacing:.05em}.compass{width:63px;height:63px;position:relative;border-radius:50%;border:1px solid #fffa;display:flex;align-items:center;justify-content:center;text-shadow:none}
+.compass svg{width:60px;height:60px;stroke:none;position:absolute;inset:0}.compass em{font:600 12px/1 system-ui;letter-spacing:0}
+.rail{display:flex;gap:13px;align-items:center;pointer-events:auto;padding:15px 0 0;border-top:1px solid #ffffff5e}
+.rail>.glass{width:40px;height:40px;border-radius:50%;flex-shrink:0}.rail>.glass:hover{background:#46716c}
+nav{display:flex;gap:10px;overflow-x:auto;scrollbar-width:none;flex:1;overscroll-behavior:contain;padding:3px 2px 5px;scroll-snap-type:x proximity}
+nav::-webkit-scrollbar{display:none}
+nav button{position:relative;display:block;border-radius:9px;flex:1 0 clamp(106px,6.65vw,154px);height:clamp(72px,8.4vh,108px);box-shadow:0 2px 6px #0003;scroll-snap-align:start}
+nav button img{position:absolute;inset:0;display:block;object-fit:cover;width:100%;height:100%;border-radius:inherit;opacity:.92}
+nav button span{position:absolute;inset:0;display:flex;align-items:flex-end;justify-content:center;white-space:nowrap;line-height:31px;letter-spacing:.03em;border-radius:inherit;font-size:12px;font-weight:500;text-shadow:0 1px 6px #0007;background:linear-gradient(transparent 20%,#07242810 35%,#082425e8 100%)}
+nav button[aria-current=true]{outline:2px solid #f9dd9a;outline-offset:1px}nav button[aria-current=true] img{opacity:1}nav button[aria-current=true] span{font-weight:bold;color:var(--hi)}
+footer{position:absolute;bottom:7px;left:var(--edge);right:var(--edge);text-align:center;color:#ecf5f1d9;font-size:10px;text-shadow:0 1px 3px #051c24}
+footer a:hover{text-decoration:underline}.clean #bar,.clean #bottom,.clean #zoomBar,.clean .scrim,.clean #mapCard{display:none}.clean footer{background:#08343580;border-radius:6px;margin:auto;width:fit-content;padding:2px 8px}
+@media(max-width:850px){.tools button{padding:0 8px;min-width:36px}.tools button span{display:none}.tools i{display:none}.info>span{display:none}.location{margin-bottom:15px}.rail{gap:8px}.rail>.glass{width:35px;height:35px}#mapCard{top:76px}.logo b{font-size:19px}.logo small{font-size:9px;letter-spacing:.09em}.logo svg{width:34px;height:34px}}
+@media(max-width:575px){:root{--edge:14px}#bar{top:max(13px,env(safe-area-inset-top));gap:6px}.logo{gap:6px}.logo b{font-size:16px}.logo small{font-size:8px;letter-spacing:.018em}.logo>svg{display:none}.tools{padding:3px}.tools button{height:34px;min-width:31px;padding:0 7px}.tools svg{height:18px;width:18px}#zoomBar{top:36%}#zoomBar button{width:30px;height:34px}.compass{transform:scale(.86);flex-shrink:0}.location{margin-bottom:13px;align-items:center}.location small{font-size:10px}h1{font-size:25px;margin:4px 0}p{font-size:12px;max-width:72vw}#bottom{bottom:max(40px,env(safe-area-inset-bottom))}.rail{padding-top:9px;gap:6px}.rail>.glass{display:none}nav{gap:8px}nav button{flex-basis:95px;height:67px}footer{font-size:9px;bottom:5px}#mapCard{top:65px}#atlas button{height:20px;width:20px}}
+@media(max-height:540px){#bar{top:8px}.logo>svg,.info,p,.location small,#zoomBar{display:none}.logo b{font-size:17px}#bottom{bottom:23px}.location{margin-bottom:3px}h1{font-size:22px;margin:0}.rail{padding-top:3px}nav button{flex-basis:91px;height:52px}nav button span{font-size:11px;line-height:22px}#mapCard{top:57px;width:min(90vw,calc(150svh - 180px));padding:6px}footer{bottom:3px;font-size:9px}}
+</style></head>
+<body>
+<canvas id="sphere" aria-label="拖动环视全景，用滚轮或双指缩放" tabindex="0"></canvas><div class="scrim"></div>
+<div id="bar">
+<div class="logo"><svg viewBox="0 0 48 48"><path d="M3 37h42M6 34V13l18-6 18 6v21M4 16h40M11 19v15m5-15v15m16 0V19m5 0v15M20 34V23h8v11M3 41h42"/></svg><div><b>九龙湖校区</b><small>东南大学　 /　 全景漫游</small></div></div>
+<div class="tools glass">
+<button id="map" aria-pressed="false" title="位置图 M" aria-label="位置图"><svg viewBox="0 0 24 24"><path d="M2 5l7-3 6 3 7-3v17l-7 3-6-3-7 3ZM9 2v17m6-14v17"/></svg><span>位置图</span></button>
+<button id="turn" aria-pressed="false" title="自动环视 空格" aria-label="自动环视"><svg viewBox="0 0 24 24"><path d="M4 11a9 5 0 1 1 4 6M2 8v5h5m4-8 5 3-5 3Z"/></svg><span>环视</span></button>
+<button id="reset" aria-label="复位" title="复位 R"><svg viewBox="0 0 24 24"><path d="M4 10a8.5 8.5 0 1 1 1 7M3 4v6h6M12 9v3l3 2"/></svg></button><i></i>
+<button id="clean" aria-label="隐藏界面" title="隐藏界面 H"><svg viewBox="0 0 24 24"><path d="M2 12Q12-3 22 12 12 27 2 12M3 21 21 3"/><circle cx="12" cy="12" r="3.2"/></svg></button>
+<button id="full" aria-label="全屏" title="全屏 F"><svg viewBox="0 0 24 24"><path d="M3 9V3h6m6 0h6v6M3 15v6h6m6 0h6v-6"/></svg></button>
+</div></div>
+<aside id="mapCard" class="glass" hidden><div class="head">全景位置<small>点选编号换景</small></div><div id="atlas"><img src="@@MAP@@" alt="校园正投影示意图"></div></aside>
+<div id="status" role="status">正在打开全景…</div>
+<div id="zoomBar" class="glass"><button id="plus" title="放大" aria-label="放大">＋</button><span id="magnify">1.0×</span><button id="minus" title="缩小" aria-label="缩小">−</button></div>
+<button id="restore" hidden class="glass" aria-label="显示界面" title="显示界面 H"><svg viewBox="0 0 24 24"><path d="M2 12Q12-3 22 12 12 27 2 12"/><circle cx="12" cy="12" r="3"/></svg></button>
+<div id="bottom">
+<div class="location"><div aria-live="polite"><small id="counter"></small><h1></h1><p id="tip"></p></div>
+<div class="info"><span>拖动环视　·　滚轮缩放　·　← → 换景</span>
+<div class="compass"><svg viewBox="0 0 64 64" id="dial"><path fill="#ffd698" d="M32 1 37 12 32 10 27 12Z"/><path d="M4 32h5m46 0h5M32 55v5" stroke-width="2" stroke="white"/></svg><em id="bearing"></em></div></div></div>
+<div class="rail"><button id="prev" class="glass" aria-label="上一景"><svg viewBox="0 0 24 24"><path d="M15 4l-8 8 8 8"/></svg></button><nav aria-label="全景视点"></nav><button id="next" class="glass" aria-label="下一景"><svg viewBox="0 0 24 24"><path d="m9 4 8 8-8 8"/></svg></button></div>
+</div>
+<footer>三维渲染　建筑改编 <a href="https://github.com/dongbaiwei/SEU-Jiulonghu" target="_blank" rel="noopener">© dongbaiwei</a> · <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener">CC BY 4.0</a>　<a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">© OpenStreetMap contributors</a>　<a href="https://polyhaven.com/" target="_blank" rel="noopener">Poly Haven</a></footer>
+<script id="scenes" type="application/json">@@SCENES@@</script><script>@@SCRIPT@@</script>
+</body></html>

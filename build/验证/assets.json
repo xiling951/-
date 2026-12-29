@@ -1,0 +1,13 @@
+{
+  "surfaces": 14,
+  "normals": 4,
+  "plants_and_seating": 9,
+  "plant_textures": 19,
+  "verified_arrays": {
+    "architecture.npz": 164,
+    "facades.npz": 36,
+    "kit.npz": 49,
+    "specimens.npz": 20
+  },
+  "upstream_blend_files": 9
+}

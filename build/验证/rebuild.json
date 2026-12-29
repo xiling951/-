@@ -1,0 +1,22 @@
+{
+  "status": "PASS",
+  "mode": [
+    "Prepare",
+    "Exchange",
+    "Offline"
+  ],
+  "checked_input_count": 176,
+  "note": "从解压后的制作版源码重新执行。两份 .blend 的文件字节不相同。除文件大小和散列外，原生检查结果一致。地图、目录和 GLB 逐字节相同。",
+  "same_bytes": {
+    "data/建筑目录.csv": "fb2ad98543b391f3c13b17951dfa654610892845fae31e6f3fb25eb533ab1bea",
+    "data/campus.json": "ece50fae802b25e995ca8291bfea10c834f2af0e79203dee327c3ca464d6b076",
+    "build/九龙湖校区.glb": "4eaf0469cb35772b1a98d248ff7b7767d4d8d23f140d1362dbfdff4c53e56fce"
+  },
+  "same_native_summary": true,
+  "same_reports": [
+    "geometry",
+    "clearances",
+    "instances",
+    "glb-import"
+  ]
+}

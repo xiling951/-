@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,user-scalable=no,viewport-fit=cover">
+<link rel="icon" href="data:,"><meta name="theme-color" content="#133f40"><title>东南大学 · 九龙湖校区 | 三维漫游 · 精细版</title><style>__STYLE__</style></head>
+<body>
+<main id="scene" aria-label="可交互三维校园"></main>
+<section id="wait"><div class="loader">
+ <div class="stamp">湖</div><h1>九龙湖校区</h1><p id="waitText">正在展开三维沙盘</p><div class="progress"><i id="bar"></i></div>
+</div></section>
+<header class="hud">
+ <div class="heading"><div class="seal"><svg viewBox="0 0 42 42" aria-hidden="true"><path d="M6 35h30M9 31h24M10 28V10h22v18M15 28V17l6-5 6 5v11M18 28v-9l3-2.5 3 2.5V28M5 31h3m26 0h3"/></svg></div>
+ <div><h2>东南大学</h2><p>九龙湖校区 · 精细版</p></div></div>
+ <nav class="tools">
+ <button type="button" id="weather" title="更换天气" aria-expanded="false"><i data-icon="sun"></i><span>晴日</span><i data-icon="chev"></i></button>
+ <button type="button" id="full" title="全屏 F" aria-label="全屏"><i data-icon="full"></i></button>
+ <button type="button" id="about" title="操作与来源" aria-label="操作说明"><i data-icon="about"></i></button>
+ </nav>
+ <div id="skyList" hidden></div>
+</header>
+<section class="address hud"><span id="shotNo">04　/　54</span><h1 id="here">校区全景</h1>
+<div id="description">南京 · 江宁</div><div class="arrows"><button type="button" title="上一视角" aria-label="上一视角" id="back"><i data-icon="left"></i></button>
+<button type="button" title="下一视角" aria-label="下一视角" id="next"><i data-icon="right"></i></button></div></section>
+<footer class="hud"><div id="tip">拖动旋转　·　滚轮缩放　·　右键平移</div>
+ <div class="dock">
+ <button type="button" id="guide" class="primary" title="浏览地点 M"><i data-icon="map"></i>地点<kbd>M</kbd></button>
+ <button type="button" id="orbit" class="on" title="沙盘视角"><i data-icon="cube"></i>沙盘</button>
+ <button type="button" id="walk" title="切换步行 V"><i data-icon="walk"></i>步行</button>
+ <button type="button" id="tour" title="播放十段运镜 T"><i data-icon="film"></i><span>飞览</span></button><div class="divider"></div>
+ <button type="button" id="burst" title="虚拟水晶爆破 E"><i data-icon="spark"></i><span>水晶爆破</span><kbd>E</kbd></button>
+ </div>
+</footer>
+<aside id="places" hidden>
+ <div class="asideHead"><h2>校园导览</h2><button class="close" id="closePlaces" aria-label="关闭导览"><i data-icon="close"></i></button></div>
+ <label class="search"><i data-icon="search"></i><input type="search" id="query" aria-label="搜索建筑或机位" placeholder="搜索建筑、宿舍或机位"></label>
+ <div class="tabs"><button class="sel" id="toViews">摄影机位 <small>54</small></button><button id="toBuildings">建筑目录 <small>201</small></button></div>
+ <div id="mapBox"><svg id="plan" viewBox="-820 -683 1985 1560" aria-label="点击校园平面图切换地点" role="img"></svg><span class="mapHint">点选建筑</span><button type="button" id="expand" aria-label="展开地图" aria-pressed="false"><b>放大地图</b><b>收起地图</b></button>
+ <div id="orientation" aria-label="指北针和比例尺"><svg height="35" width="23" viewBox="0 0 23 35" aria-hidden="true"><text x="12" y="9" font-size="10" font-weight="800" fill="#154a41" text-anchor="middle">N</text><path d="M11 12 18 32 11 28 4 32Z" fill="#154a41" transform="rotate(3.66 11 22)"/></svg><b id="mapUnit"></b></div>
+ <div id="zoomers"><button id="zoomIn" aria-label="放大">＋</button><button id="zoomOut" aria-label="缩小">−</button><button id="resetZoom">全图</button></div>
+ <div id="keyMap"><b>地标</b><b>教学与配套</b><b>宿舍</b><b>水域</b><b>步道</b></div></div>
+ <section id="list"></section>
+</aside>
+<section id="manual" role="dialog" aria-modal="true" hidden>
+ <div class="asideHead"><h2>如何漫游</h2><button class="close" id="closeManual" aria-label="关闭说明"><i data-icon="close"></i></button></div>
+ <dl><dt>沙盘</dt><dd>拖动旋转，右键平移，滚轮或双指缩放。双击建筑查看名称，方向键切换机位。</dd>
+ <dt>步行</dt><dd>用 WASD 或方向键行走，按住 Shift 加速，拖动转身。触屏可用左下角方向键。</dd>
+ <dt>飞览</dt><dd>自动播放十四组摄影机运镜。再次点击或按 Esc 返回沙盘。</dd>
+ <dt>水晶</dt><dd>按 E 让广场上虚拟水晶散开并复原。此效果仅作用于数字展品。</dd></dl>
+ <p class="shortcuts">M 地点　V 步行　F 全屏　H 隐藏界面　R 回到全景</p>
+ <p class="fine">精细版 2.1 · 独立外景模型。201 处建筑和连廊，54 个视角。教研楼、景观和楼高有估算，钟山书院为方案示意。步行范围只适用于模型。</p>
+ <p class="fine">部分建筑改编自 <a href="https://github.com/dongbaiwei/SEU-Jiulonghu" target="_blank" rel="noopener">© dongbaiwei《东南大学九龙湖校区数字重建》v1.0.0</a>，按 <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener">CC BY 4.0</a> 调整网格、坐标、材质和配景。材质、植物与座椅取自 <a href="https://polyhaven.com/license" target="_blank" rel="noopener">Poly Haven · CC0</a>。</p>
+ <p class="fine"><a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">© OpenStreetMap contributors · ODbL</a>　<a href="https://jbjsc.seu.edu.cn/2025/0630/c44712a534647/page.htm" target="_blank" rel="noopener">校方规划参考</a>　<a href="https://threejs.org" target="_blank" rel="noopener">Three.js</a></p>
+</section>
+<div id="pad" hidden><button data-key="KeyW">▲</button><button data-key="KeyA">◀</button><button data-key="KeyS">▼</button><button data-key="KeyD">▶</button></div>
+<output id="notify" role="status" hidden></output>
+<div class="credit"><a href="https://github.com/dongbaiwei/SEU-Jiulonghu" target="_blank" rel="noopener">建筑改编 © dongbaiwei · CC BY 4.0</a>　<a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">© OpenStreetMap contributors · ODbL</a></div>
+<script>__DATA__</script><script type="application/octet-stream" id="pack">__PACK__</script><script>__APP__</script>
+</body></html>

@@ -1,0 +1,140 @@
+{
+  "footprints": 201,
+  "map_time": "2026-12-28T20:36:08Z",
+  "area_m2": 2459458.62,
+  "osm_boundary": 171389014,
+  "map_data_sha256": "ece50fae802b25e995ca8291bfea10c834f2af0e79203dee327c3ca464d6b076",
+  "donor_geometry_sha256": "c9b6d36073722708aec95c99eb7074056efb1b3d7e26485be7c52626467d8c56",
+  "note": "仅比较九组模型底面与同源地图轮廓，不能推算实地误差。树木检查采用树干中心的平面投影，近景树可能位于花池、院落和架空区域。",
+  "regular": 7891,
+  "near_field": 123,
+  "tree_centre_overlap": {
+    "buildings": {
+      "regular": 0,
+      "near_field": 2
+    },
+    "water": {
+      "regular": 0,
+      "near_field": 0
+    },
+    "asphalt": {
+      "regular": 0,
+      "near_field": 0
+    },
+    "walk": {
+      "regular": 0,
+      "near_field": 1
+    },
+    "cycle": {
+      "regular": 0,
+      "near_field": 1
+    },
+    "bike": {
+      "regular": 0,
+      "near_field": 32
+    },
+    "cars": {
+      "regular": 0,
+      "near_field": 0
+    },
+    "meadow": {
+      "regular": 0,
+      "near_field": 0
+    }
+  },
+  "adapted_base": [
+    {
+      "name": "梅园食堂",
+      "osm": 171399649,
+      "part": "meiyuan",
+      "footprint_iou": 0.9857,
+      "centroid_offset_m": 0.509,
+      "map_area_m2": 3625.9,
+      "model_area_m2": 3625.2,
+      "bottom_faces": 8
+    },
+    {
+      "name": "橘园食堂",
+      "osm": 299961611,
+      "part": "juyuan",
+      "footprint_iou": 0.96856,
+      "centroid_offset_m": 0.85,
+      "map_area_m2": 4174.2,
+      "model_area_m2": 4168.7,
+      "bottom_faces": 15
+    },
+    {
+      "name": "桃园食堂",
+      "osm": 300020021,
+      "part": "taoyuan",
+      "footprint_iou": 0.98639,
+      "centroid_offset_m": 0.514,
+      "map_area_m2": 4371.3,
+      "model_area_m2": 4365.8,
+      "bottom_faces": 1
+    },
+    {
+      "name": "金智楼",
+      "osm": 299961621,
+      "part": "jinzhi",
+      "footprint_iou": 0.97922,
+      "centroid_offset_m": 0.565,
+      "map_area_m2": 2097.8,
+      "model_area_m2": 2097.7,
+      "bottom_faces": 6
+    },
+    {
+      "name": "计算机楼",
+      "osm": 299961623,
+      "part": "cse",
+      "footprint_iou": 0.97657,
+      "centroid_offset_m": 0.58,
+      "map_area_m2": 1804.7,
+      "model_area_m2": 1804.3,
+      "bottom_faces": 8
+    },
+    {
+      "name": "田家炳楼",
+      "osm": 300010619,
+      "part": "tian",
+      "footprint_iou": 0.97494,
+      "centroid_offset_m": 0.537,
+      "map_area_m2": 2209.6,
+      "model_area_m2": 2208.8,
+      "bottom_faces": 6
+    },
+    {
+      "name": "田家炳楼",
+      "osm": 300010601,
+      "part": "tianN",
+      "footprint_iou": 0.98403,
+      "centroid_offset_m": 0.539,
+      "map_area_m2": 894.4,
+      "model_area_m2": 894.6,
+      "bottom_faces": 2
+    },
+    {
+      "name": "软件楼",
+      "osm": 299961609,
+      "part": "soft",
+      "footprint_iou": 0.97955,
+      "centroid_offset_m": 0.573,
+      "map_area_m2": 1713.3,
+      "model_area_m2": 1712.7,
+      "bottom_faces": 8
+    },
+    {
+      "name": "电子电工实验楼",
+      "osm": 299961597,
+      "part": "e2",
+      "footprint_iou": 0.98427,
+      "centroid_offset_m": 0.55,
+      "map_area_m2": 1739.6,
+      "model_area_m2": 1739.2,
+      "bottom_faces": 6
+    }
+  ],
+  "min_iou": 0.96856,
+  "max_iou": 0.98639,
+  "mean_iou": 0.97991
+}

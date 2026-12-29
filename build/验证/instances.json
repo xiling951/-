@@ -1,0 +1,11 @@
+{
+  "groups": 47,
+  "forest": 7891,
+  "details": 4558,
+  "checked": 12449,
+  "attributeArrays": 141,
+  "largestAbsoluteError": 0.00005859375005456968,
+  "rotationNormError": 4.088789840039908e-8,
+  "unusedNotices": 141,
+  "matchedToInstancing": 141
+}
